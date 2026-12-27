@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "FFWrapped Legacy Score",
+  "version": "1.0.0",
+  "description": "Adds a customizable 0–100 Legacy Score card at the bottom of FFWrapped League History pages, isolating playoff-only bonus credit from consolation games.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://ffwrapped.com/*",
+        "https://www.ffwrapped.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
